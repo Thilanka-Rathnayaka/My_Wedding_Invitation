@@ -118,7 +118,7 @@ Drop an MP3 named **`bg_music.mp3`** into `Assets/music/`.
 
 ### 3️⃣ Preview it locally 👀
 
-> ⚠️ Don't just double-click `index.html`. The **Download My Invitation** button
+> 👉 just double-click `index.html`. The **Download My Invitation** button
 > needs the site served over `http(s)`, because browsers block canvas downloads
 > from `file://` pages.
 
